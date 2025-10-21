@@ -1,0 +1,77 @@
+{"level":"info","message":"🚀 Server running on http://localhost:5000","timestamp":"2025-10-21 14:29:38"}
+{"level":"info","message":"📊 Environment: development","timestamp":"2025-10-21 14:29:38"}
+{"level":"info","message":"🌐 Frontend URL: http://localhost:3000","timestamp":"2025-10-21 14:29:38"}
+{"duration":"8ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 14:40:04"}
+{"filters":{},"level":"info","message":"Property search request","timestamp":"2025-10-21 14:40:16"}
+{"filters":{},"hasWeatherFilter":false,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 14:40:16"}
+{"level":"info","message":"Found 20 properties from database","timestamp":"2025-10-21 14:40:18"}
+{"duration":"1250ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 14:40:18"}
+{"filters":{},"level":"info","message":"Property search request","timestamp":"2025-10-21 16:13:49"}
+{"filters":{},"hasWeatherFilter":false,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 16:13:49"}
+{"level":"info","message":"Found 20 properties from database","timestamp":"2025-10-21 16:13:50"}
+{"duration":"1282ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 16:13:50"}
+{"filters":{"maxHumidity":60,"searchText":"Delhi"},"level":"info","message":"Property search request","timestamp":"2025-10-21 16:14:01"}
+{"filters":{"maxHumidity":60,"searchText":"Delhi"},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 16:14:01"}
+{"level":"info","message":"Found 29 properties from database","timestamp":"2025-10-21 16:14:02"}
+{"level":"info","message":"Fetched weather for 29/29 properties","timestamp":"2025-10-21 16:14:03"}
+{"level":"info","message":"0 properties match weather filters","timestamp":"2025-10-21 16:14:03"}
+{"duration":"1915ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 16:14:03"}
+{"level":"info","message":"🚀 Server running on http://localhost:5000","timestamp":"2025-10-21 16:53:39"}
+{"level":"info","message":"📊 Environment: development","timestamp":"2025-10-21 16:53:39"}
+{"level":"info","message":"🌐 Frontend URL: http://localhost:3000","timestamp":"2025-10-21 16:53:39"}
+{"filters":{},"level":"info","message":"Property search request","timestamp":"2025-10-21 16:59:48"}
+{"filters":{},"hasWeatherFilter":false,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 16:59:48"}
+{"level":"info","message":"Found 20 properties from database","timestamp":"2025-10-21 16:59:49"}
+{"duration":"1012ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 16:59:49"}
+{"filters":{"weatherCondition":"Clear"},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:18"}
+{"filters":{"weatherCondition":"Clear"},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:18"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:18"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:20"}
+{"level":"info","message":"1 properties match weather filters","timestamp":"2025-10-21 17:00:20"}
+{"duration":"1541ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:20"}
+{"filters":{"weatherCondition":"Rainy"},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:23"}
+{"filters":{"weatherCondition":"Rainy"},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:23"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:23"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:23"}
+{"level":"info","message":"19 properties match weather filters","timestamp":"2025-10-21 17:00:23"}
+{"duration":"85ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:23"}
+{"filters":{"weatherCondition":"Snow"},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:29"}
+{"filters":{"weatherCondition":"Snow"},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:29"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:29"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:29"}
+{"level":"info","message":"0 properties match weather filters","timestamp":"2025-10-21 17:00:29"}
+{"duration":"67ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:29"}
+{"filters":{"minTemp":33,"weatherCondition":"Snow"},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:31"}
+{"filters":{"minTemp":33,"weatherCondition":"Snow"},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:31"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:31"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:31"}
+{"level":"info","message":"0 properties match weather filters","timestamp":"2025-10-21 17:00:31"}
+{"duration":"57ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:31"}
+{"filters":{},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:34"}
+{"filters":{},"hasWeatherFilter":false,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:34"}
+{"level":"info","message":"Found 20 properties from database","timestamp":"2025-10-21 17:00:34"}
+{"duration":"113ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":304,"timestamp":"2025-10-21 17:00:34"}
+{"filters":{"minTemp":5},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:35"}
+{"filters":{"minTemp":5},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:35"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:35"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:35"}
+{"level":"info","message":"100 properties match weather filters","timestamp":"2025-10-21 17:00:35"}
+{"duration":"99ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:35"}
+{"filters":{"minTemp":50},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:36"}
+{"filters":{"minTemp":50},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:36"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:36"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:36"}
+{"level":"info","message":"0 properties match weather filters","timestamp":"2025-10-21 17:00:36"}
+{"duration":"59ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:36"}
+{"filters":{"minHumidity":52,"minTemp":50},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:39"}
+{"filters":{"minHumidity":52,"minTemp":50},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:39"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:39"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:39"}
+{"level":"info","message":"0 properties match weather filters","timestamp":"2025-10-21 17:00:39"}
+{"duration":"59ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:39"}
+{"filters":{"minHumidity":52,"minTemp":10},"level":"info","message":"Property search request","timestamp":"2025-10-21 17:00:40"}
+{"filters":{"minHumidity":52,"minTemp":10},"hasWeatherFilter":true,"level":"info","message":"Fetching properties","timestamp":"2025-10-21 17:00:40"}
+{"level":"info","message":"Found 100 properties from database","timestamp":"2025-10-21 17:00:40"}
+{"level":"info","message":"Fetched weather for 100/100 properties","timestamp":"2025-10-21 17:00:40"}
+{"level":"info","message":"82 properties match weather filters","timestamp":"2025-10-21 17:00:40"}
+{"duration":"64ms","ip":"::1","level":"info","message":"Request completed","method":"GET","path":"/","statusCode":200,"timestamp":"2025-10-21 17:00:40"}
